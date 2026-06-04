@@ -1,0 +1,200 @@
+body{
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f5f6f8; /* Light gray background for the entire page */
+    height: 100vh;
+}
+.container{
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    height: 100vh;
+}
+
+aside{
+    background-color: #131313;
+    padding: 20px;
+    color: #fff;
+    border-left: 1px solid #333;
+    border-radius: 25px 0px;
+}
+
+.dashboard-grid{
+    display: grid;
+    grid-template-columns: repeat(2fr, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.top-nav-bar{
+    display: flex;
+    justify-content: space-between; /* Space between left and right sections */
+    align-items: center;
+    padding: 12px 24px;
+    background-color: #fff;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 16px; /* Space between icons and avatar */
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    background-color: #f5f6f8;/* Light gray background for the search bar */
+    border: 1px solid #e8e8e8;
+    border-radius: 6px 14px;
+    width: 200px;
+}
+.search-icon{
+    font-size: 14px;
+    color: #656e7b; /* Muted gray for the search icon */
+    margin-right: 8px;
+}
+
+.search-input {
+    border: none;
+    background: transparent;
+    outline: none; /* Remove default focus outline */
+    width: 100%;
+    font-size: 14px;
+}
+.trial-pill{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e8ecfe; /* Light blue background for the trial pill */
+    color: #2b3990; /* Asana Blue for text */
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.trial-days{
+    font-size: 12px;
+    font-weight: 600;
+    color: #2b3990; /* Asana Blue for the number of days */ 
+}
+
+.billing-link {
+    font-size: 11px;
+    color: #4561ec; /* Asana Blue for the "Upgrade" link */
+    text-decoration: none;
+}
+
+.billing-link:hover {
+    text-decoration: underline;
+}
+
+.add-btn {
+    background-color: #f06540; /* Asana Blue for the "Add" button */
+    color: #ffffff;
+    width: 28px;
+    height: 28px;
+    border: none;;
+    font-size: 18px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.mini-avatar {
+    width: 32px;
+    height: 32px;
+    background-color: #e9c47a; /* The warm gold color */
+    color: #2a2a2a;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    
+    /* Center the "Ka" text perfectly */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Spacing between avatar and text */
+}
+
+.profile-meta {
+  display: flex;
+  gap: 16px; /* Spacing between time and email */
+  margin-top: 4px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background-color: #e9c47a; /* The warm gold color */
+  color: #2a2a2a;
+  font-size: 28px;
+  font-weight: 500;
+  border-radius: 50%;
+  
+  /* Center the "Ka" text perfectly */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-name {
+  font-size: 24px;
+  font-weight: 600;
+  color: #151b26;
+  margin: 0;
+}
+
+.profile-meta {
+  font-size: 14px;
+  color: #656e7b; /* Muted gray for icons/secondary text */
+}
+
+/* Base Button Styles */
+.btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* "Set out of office" Button */
+.btn-secondary {
+  background-color: transparent;
+  color: #151b26;
+  border: 1px solid #c5c7ca;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.btn-secondary:hover {
+  background-color: #f5f6f8;
+}
+
+/* "Edit profile" Button */
+.btn-primary {
+  background-color: #4561ec; /* Asana Blue */
+  color: #ffffff;
+  border: none;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #354ec2;
+}
